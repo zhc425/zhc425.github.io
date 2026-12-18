@@ -18,7 +18,7 @@
 ## 下载
 
 <!-- downloads:start -->
-- 蓝奏云网盘（v2.9）：安卓 <https://wwbsj.lanzoup.com/ie1Qe4iv0zyd> · iPhone <https://wwbsj.lanzoup.com/iHrSz4iv1jaj> · 密码 **0874**
+- 蓝奏云网盘（v3.0）：安卓 <https://wwbsj.lanzoup.com/ibWX14k52j8j> · iPhone <https://wwbsj.lanzoup.com/i4ufd4k52oxe> · 密码 **0874**
 - GitHub Releases：<https://github.com/Ckxkx/account-atlas/releases/latest>
 <!-- downloads:end -->
 - 网页版：<https://huichen.dev/account-atlas/>
